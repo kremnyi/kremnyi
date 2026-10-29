@@ -23,6 +23,7 @@ Owned product delivery and contributed hands-on development across the public ma
 
 - Marketplace with multilingual discovery, revenue filters, SEO, blog, and knowledge base
 - Internal CRM with shared contacts, private verification evidence, and listing-image generation
+- LLM-assisted listing intake in the CRM, with bilingual copy drafts editors review
 - Seller valuation intake with separate reported and provider-verified metrics
 - Subscription cohort forecasts, growth and no-new-subscriber scenarios, and acquisition-review reports
 - Due-diligence and transfer checklists, plus post-close investor reporting
@@ -50,7 +51,7 @@ An incomplete subscription-duration import should not silently turn a weekly mod
 
 ## Commercial results
 
-Across my Approck work: $1.4m+ in closed investment deals, 50+ acquisitions mediated, and 100+ applications evaluated with full due diligence. Grew the marketplace website from zero to ~3k monthly active users and approximately 100 leads per month.
+Across my Approck work: $1.4m+ in closed investment deals, 50+ acquisitions mediated, and 100+ applications evaluated. Grew the marketplace website from zero to ~3k monthly active users and approximately 100 leads per month.
 
 ## Ongoing operations
 

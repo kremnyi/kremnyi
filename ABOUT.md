@@ -6,7 +6,7 @@ Technical Product & Growth Manager with 9+ years in IT, shipping code, leading t
 
 ### Product & Growth
 
-At Approck VC, I own marketplace ops, deal flow, data analytics and forecasting. $1.4m+ investment closed, 50+ acquisitions mediated, 100+ applications evaluated with full due diligence, and the marketplace website grown from zero to ~3k monthly active users and ~100 leads per month.
+At Approck VC, I own marketplace ops, deal flow, data analytics and forecasting. $1.4m+ investment closed, 50+ acquisitions mediated, 100+ applications evaluated, and the marketplace website grown from zero to ~3k monthly active users and ~100 leads per month.
 
 ### Technical execution
 
@@ -14,7 +14,7 @@ I ship Next.js & PHP marketplace features, build Python and n8n automations, and
 
 ### Team & operations
 
-7+ years leading distributed delivery teams across 11 functional disciplines — backend, frontend, native iOS/Android, UI/UX, QA, DevOps, and more. Joined as Project Coordinator, grew into PM and COO, delivered 100+ projects for clients in 20+ countries across 6 continents and 10+ time zones, wrote 3,800+ task specifications, hired 40+ people, managed 50+, kept 5 clients for 3–5 years, and at peak coordinated 13 concurrent projects with 30 developers and 18 stakeholders. As COO, I ran weekly planning for the whole portfolio: up to 40 active projects and 5 project managers. 14 of those projects shipped native mobile apps, and my teams pushed ~100 production releases across the App Store, Google Play, and the web.
+7+ years leading distributed delivery teams across 11 functional disciplines — backend, frontend, native iOS/Android, UI/UX, QA, DevOps, and more. Joined as Project Coordinator, grew into PM and COO, delivered 100+ projects for clients in 20+ countries across 6 continents and 10+ time zones, wrote 3,800+ task specifications, hired 40+ people, managed 50+, kept 5 clients for 3–5 years, and at peak coordinated 13 concurrent projects with 30 developers and 18 stakeholders. As COO, I ran weekly planning for the whole portfolio for 3 years: up to 40 active projects and 5 project managers, and cut average bench time by 30% and infrastructure costs by ~50%. 14 of those projects shipped native mobile apps, and my teams pushed ~100 production releases across the App Store, Google Play, and the web.
 
 ## How I work
 
@@ -22,7 +22,7 @@ I orchestrate AI agents. I have written 3,800+ task specs for human teams, and t
 
 ## Background
 
-Computer Science B.Sc. and M.Sc. from Poltava National Technical University, with MBA coursework in Business Administration at ISMA University of Applied Sciences. Credentials include Google Project Management, Professional Scrum Master, IBM Generative AI for Project Managers, Agile with Atlassian Jira, AWS Cloud Practitioner Essentials, Microsoft Applied Skills (Azure), Google Analytics and Google Ads, and Anthropic AI Fluency. I started as a web developer: freelancing on Upwork from 2017 to 2021 (25 jobs, 400+ billed hours, 100% Job Success Score, clients across the US, UK, EU, Canada, Colombia, and Israel) and, from 2018 to 2021, as the remote web developer for PRTS Media, a Montreal web agency, working directly with its CEO.
+Computer Science B.Sc. and M.Sc. from Poltava National Technical University, with MBA coursework in Business Administration at ISMA University of Applied Sciences. Credentials include Google Project Management, Professional Scrum Master, IBM Generative AI for Project Managers, Agile with Atlassian Jira, AWS Cloud Practitioner Essentials, Microsoft Applied Skills (Azure), Google Analytics and Google Ads, and Anthropic AI Fluency. I started as a web developer: freelancing on Upwork from 2017 to 2021 (25 jobs, 400+ billed hours, 100% Job Success Score, 5.0 rating, clients across the US, UK, EU, Canada, Colombia, and Israel) and, from 2018 to 2021, as the remote web developer for PRTS Media, a Montreal web agency, working directly with its CEO.
 
 ## Open for
 

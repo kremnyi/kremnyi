@@ -33,7 +33,7 @@ Coordinated scraper stability, data quality fixes, AWS/server migrations, databa
 
 ## Delivery scale
 
-**Published scale:** 300+ tasks • 11 contributors
+**Published scale:** 600+ hours • 300+ tasks • 11 contributors
 
 Team mix: 5 backend, 2 frontend, 2 UI/UX, 1 DevOps, 1 QA.
 
